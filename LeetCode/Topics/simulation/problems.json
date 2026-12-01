@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-11-16T06:31:39.077Z",
+  "updatedAt": "2026-12-01T09:31:37.798Z",
   "problems": [
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "LeetCode/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "LeetCode/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2149-rearrange-array-elements-by-sign.java",
+          "path": "LeetCode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
+          "sha": "3a48b77dcf663a0267013ac66423288edc8eb2fd",
+          "lastSyncedAt": "2026-12-01T09:31:37.798Z"
+        }
+      ]
+    },
     {
       "frontendId": "2243",
       "title": "Calculate Digit Sum of a String",
