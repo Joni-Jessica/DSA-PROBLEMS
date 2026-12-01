@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-11-18T09:24:13.193Z",
+  "updatedAt": "2026-12-01T08:38:52.037Z",
   "problems": [
     {
       "frontendId": "169",
@@ -23,7 +23,7 @@
           "filename": "0169-majority-element.java",
           "path": "LeetCode/0169-majority-element/0169-majority-element.java",
           "sha": "387fc9bba2bb32ef7a52f72f63859b1f1fd74937",
-          "lastSyncedAt": "2026-09-30T10:55:11.975Z"
+          "lastSyncedAt": "2026-12-01T08:38:52.037Z"
         }
       ]
     },
