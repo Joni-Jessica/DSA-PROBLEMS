@@ -2,10 +2,31 @@
   "version": 1,
   "topic": {
     "slug": "matrix",
-    "name": "Matrix"
+    "name": "Matrix",
+    "tagId": "61053"
   },
-  "updatedAt": "2026-09-29T11:20:05.581Z",
+  "updatedAt": "2026-12-02T19:09:43.808Z",
   "problems": [
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "LeetCode/0054-spiral-matrix/",
+      "readmePath": "LeetCode/0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0054-spiral-matrix.java",
+          "path": "LeetCode/0054-spiral-matrix/0054-spiral-matrix.java",
+          "sha": "f8c0e8d44b4a3f1c038cc7da3746819497e5e6ea",
+          "lastSyncedAt": "2026-12-02T19:09:43.808Z"
+        }
+      ]
+    },
     {
       "frontendId": "835",
       "title": "Image Overlap",
