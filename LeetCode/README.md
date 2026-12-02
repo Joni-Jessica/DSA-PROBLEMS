@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 75 | 37 | 27 | 11 |
+| 76 | 37 | 28 | 11 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 24 days | 44 |
+| 1 days | 24 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-30 | 5 |
 | 2026-10-01 | 2 |
 | 2026-10-02 | 1 |
 | 2026-10-03 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-11-18 | 6 |
 | 2026-11-20 | 3 |
 | 2026-12-01 | 1 |
+| 2026-12-03 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 45% |
+| Array | 35 | 46% |
 | String | 27 | 36% |
 | Math | 24 | 32% |
 | Hash Table | 15 | 20% |
-| Dynamic Programming | 14 | 19% |
-| Bracket Sequences | 11 | 15% |
-| Stack | 11 | 15% |
+| Dynamic Programming | 14 | 18% |
+| Bracket Sequences | 11 | 14% |
+| Stack | 11 | 14% |
 | Greedy | 8 | 11% |
 | Sorting | 8 | 11% |
 | Two Pointers | 8 | 11% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 42 |
+| [Array](Topics/array/) | 43 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
@@ -75,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Impartial Game](Topics/impartial-game/) | 2 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 24 |
-| [Matrix](Topics/matrix/) | 4 |
+| [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
@@ -90,7 +90,7 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 5 |
+| [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 11 |
