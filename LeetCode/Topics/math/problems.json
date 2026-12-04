@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-20T08:25:19.024Z",
+  "updatedAt": "2026-12-04T18:44:43.217Z",
   "problems": [
     {
       "frontendId": "7",
@@ -324,6 +324,26 @@
           "path": "LeetCode/3222-find-the-winning-player-in-coin-game/3222-find-the-winning-player-in-coin-game.java",
           "sha": "e2d1ddaacf4fbc5cbccb3ba8337a23e667791393",
           "lastSyncedAt": "2026-09-04T12:25:55.323Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3360",
+      "title": "Stone Removal Game",
+      "slug": "stone-removal-game",
+      "problemName": "3360-stone-removal-game",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/stone-removal-game/",
+      "folderPath": "LeetCode/3360-stone-removal-game/",
+      "readmePath": "LeetCode/3360-stone-removal-game/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3360-stone-removal-game.java",
+          "path": "LeetCode/3360-stone-removal-game/3360-stone-removal-game.java",
+          "sha": "b60eeb32e5bb692019449d68818ba3fc4e5ff05e",
+          "lastSyncedAt": "2026-12-04T18:44:43.217Z"
         }
       ]
     },
