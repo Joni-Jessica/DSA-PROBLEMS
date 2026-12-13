@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T18:07:16.438Z",
+  "updatedAt": "2026-12-13T19:31:12.132Z",
   "problems": [
     {
       "frontendId": "3",
@@ -504,6 +504,26 @@
           "path": "LeetCode/1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.java",
           "sha": "4cbe7d71d6672372b55fc6a78fd9703c83dd3a61",
           "lastSyncedAt": "2026-09-26T13:21:38.237Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "LeetCode/1844-replace-all-digits-with-characters/",
+      "readmePath": "LeetCode/1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1844-replace-all-digits-with-characters.java",
+          "path": "LeetCode/1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.java",
+          "sha": "63f6d67ddd43c39d241bca8f5a138c397f857960",
+          "lastSyncedAt": "2026-12-13T19:31:12.132Z"
         }
       ]
     },
